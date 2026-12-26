@@ -1,0 +1,18 @@
+test_faults_stop (test_bench.Browser.test_faults_stop) ... ok
+test_receipt (test_bench.Browser.test_receipt) ... ok
+test_ambiguous (test_policy.PolicyTests.test_ambiguous) ... ok
+test_blocked (test_policy.PolicyTests.test_blocked) ... ok
+test_commit (test_policy.PolicyTests.test_commit) ... ok
+test_navigation (test_policy.PolicyTests.test_navigation) ... ok
+test_simulated_counts (test_policy.PolicyTests.test_simulated_counts) ... ok
+test_stable_unique (test_policy.PolicyTests.test_stable_unique) ... ok
+test_uncertain_commit (test_policy.PolicyTests.test_uncertain_commit) ... ok
+test_unknown (test_policy.PolicyTests.test_unknown) ... ok
+test_visual (test_policy.PolicyTests.test_visual) ... ok
+test_break (test_route.Session.test_break) ... ok
+test_once (test_route.Session.test_once) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 4.612s
+
+OK
