@@ -1,5 +1,7 @@
 # Computer Use Fastlane v2 · 电脑操作加速
 
+**[💬 Share feedback / 使用反馈](https://github.com/linx891/computer-use-fastlane/issues)** — Tell us whether you tried Fastlane, your observed result, and what should improve. Issues are public; omit private screenshots, logs and credentials. / 欢迎反馈实际体验、效果与建议；留言公开，请勿提交私密截图、日志或凭据。
+
 [MIT](LICENSE) · [Skill](SKILL.md) · [⬇ Download / 下载 ZIP](https://github.com/linx891/computer-use-fastlane/raw/main/computer-use-fastlane.zip) · [v1](https://github.com/linx891/computer-use-fastlane/tree/d7d7dc2)
 
 Extract the ZIP and copy the enclosed computer-use-fastlane directory into your client's skills directory. Alternatively put SKILL.md alone in that directory. Invoke computer-use-fastlane with a reversible task such as “Fill the draft title and body, verify both and stop before publishing.” Check the client loaded v2. No paid service, daemon or extra driver is required by the instructions. The host supplies all access and enforces tool policy.
